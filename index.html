@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizomjon AI — Next-Gen AI Automation Platform</title>
+    <meta name="description" content="Empower your workflow with Nizomjon AI. Automate complex tasks, build custom agents, and scale your business with state-of-the-art AI technology.">
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-dot"></span> Nizomjon<span>AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Interactive Demo</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-secondary">Sign In</a>
+                <a href="#contact" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-new">NEW</span>
+                <span class="badge-text">v2.0 agentic workflows are now live!</span>
+            </div>
+            <h1 class="hero-title">
+                Automate your <span class="gradient-text">workflows</span> with autonomous AI agents.
+            </h1>
+            <p class="hero-subtitle">
+                Nizomjon AI transforms complex processes into self-improving agent workflows. Build, deploy, and scale intelligent workflows in seconds.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary btn-lg">Start Free Trial <i class="fa-solid fa-bolt"></i></a>
+                <a href="#demo" class="btn btn-outline btn-lg"><i class="fa-solid fa-play"></i> Watch Demo</a>
+            </div>
+            <div class="hero-dashboard-preview">
+                <div class="preview-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="preview-title">Nizomjon AI Studio - Agent Terminal</span>
+                </div>
+                <div class="preview-body">
+                    <div class="terminal-line"><span class="t-prompt">$</span> nizomjon-ai deploy --agent scheduler</div>
+                    <div class="terminal-line t-success">✓ Loading local workspace configurations...</div>
+                    <div class="terminal-line t-info">ℹ Deploying SchedulerAgent v2.0 (Model: Gemini 3.5 Flash)</div>
+                    <div class="terminal-line t-success">● SchedulerAgent successfully connected to Slack, Gmail, and GitHub.</div>
+                    <div class="terminal-line"><span class="t-prompt">$</span> running task: "Audit commits, build, and deploy new build..."</div>
+                    <div class="terminal-line t-pulse">● Agent active: Analyzing repository... 98% efficiency rate.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3 class="stat-number">99.9%</h3>
+                <p class="stat-label">Uptime SLA</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">10M+</h3>
+                <p class="stat-label">Tasks Automated</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">10x</h3>
+                <p class="stat-label">Faster Deployments</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">45%</h3>
+                <p class="stat-label">Cost Reduced</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <span class="section-tag">FEATURES</span>
+            <h2 class="section-title">Built for modern scaling startups</h2>
+            <p class="section-subtitle">Everything you need to automate workflows without writing boilerplate code.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-robot"></i></div>
+                <h3 class="feature-title">Autonomous Agents</h3>
+                <p class="feature-desc">AI agents that can use browsers, tools, and terminal commands to execute tasks independently.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <h3 class="feature-title">Visual Workflows</h3>
+                <p class="feature-desc">Drag and drop nodes to build powerful agent architectures with conditional triggers.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3 class="feature-title">Enterprise Security</h3>
+                <p class="feature-desc">GDPR compliant, end-to-end data encryption, and local sandbox executions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3 class="feature-title">Real-time Analytics</h3>
+                <p class="feature-desc">Track and monitor agent runs, success rates, latency, and token consumption statistics.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="demo-section">
+        <div class="demo-container">
+            <div class="demo-content">
+                <span class="section-tag">INTERACTIVE DEMO</span>
+                <h2 class="section-title">Test Nizomjon AI agents in real time</h2>
+                <p class="section-subtitle">Select a scenario below to watch how our autonomous agents plan and execute complex tasks instantly.</p>
+                
+                <div class="demo-options">
+                    <button class="demo-opt-btn active" data-scenario="deploy">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <span>Auto-Deploy App</span>
+                    </button>
+                    <button class="demo-opt-btn" data-scenario="debug">
+                        <i class="fa-solid fa-bug-slash"></i>
+                        <span>Fix Production Bug</span>
+                    </button>
+                    <button class="demo-opt-btn" data-scenario="report">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <span>Generate Financial Report</span>
+                    </button>
+                </div>
+            </div>
+            <div class="demo-terminal">
+                <div class="terminal-bar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-status">Online - Agent_Beta_01</span>
+                </div>
+                <div class="terminal-screen" id="terminal-screen">
+                    <!-- Scenario content injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <span class="section-tag">PRICING PLANS</span>
+            <h2 class="section-title">Flexible pricing for any scale</h2>
+            <p class="section-subtitle">Start building for free, then upgrade as your agentic fleet grows.</p>
+            
+            <div class="toggle-container">
+                <span class="toggle-label active" id="monthly-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label" id="yearly-label">Yearly <span class="discount-badge">Save 20%</span></span>
+            </div>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Free Plan -->
+            <div class="pricing-card">
+                <h3 class="plan-name">Developer</h3>
+                <p class="plan-desc">For hobbyists and individual developers exploring agentic tools.</p>
+                <div class="plan-price">
+                    <span class="price-symbol">$</span><span class="price-val" data-monthly="0" data-yearly="0">0</span><span class="price-period">/mo</span>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> 1 Active Agent</li>
+                    <li><i class="fa-solid fa-check"></i> 100 Runs / month</li>
+                    <li><i class="fa-solid fa-check"></i> Community Support</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+            </div>
+
+            <!-- Pro Plan (Popular) -->
+            <div class="pricing-card popular">
+                <div class="popular-tag">MOST POPULAR</div>
+                <h3 class="plan-name">Pro</h3>
+                <p class="plan-desc">For small teams and startups scaling workflow automations.</p>
+                <div class="plan-price">
+                    <span class="price-symbol">$</span><span class="price-val" data-monthly="49" data-yearly="39">49</span><span class="price-period">/mo</span>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> 10 Active Agents</li>
+                    <li><i class="fa-solid fa-check"></i> Unlimited Runs</li>
+                    <li><i class="fa-solid fa-check"></i> Visual Workflow Builder</li>
+                    <li><i class="fa-solid fa-check"></i> Priority Email Support</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-block">Upgrade to Pro</a>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="pricing-card">
+                <h3 class="plan-name">Enterprise</h3>
+                <p class="plan-desc">For high-throughput workloads requiring custom setups and SLAs.</p>
+                <div class="plan-price">
+                    <span class="price-symbol">$</span><span class="price-val" data-monthly="299" data-yearly="239">299</span><span class="price-period">/mo</span>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> Unlimited Agents</li>
+                    <li><i class="fa-solid fa-check"></i> Custom API Integrations</li>
+                    <li><i class="fa-solid fa-check"></i> Dedicated Account Manager</li>
+                    <li><i class="fa-solid fa-check"></i> 24/7 SLA Support</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline btn-block">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <span class="section-tag">TESTIMONIALS</span>
+            <h2 class="section-title">Loved by developers and teams</h2>
+            <p class="section-subtitle">See how companies are streamlining their operations using Nizomjon AI.</p>
+        </div>
+        <div class="testimonials-slider-container">
+            <div class="testimonials-slider" id="testimonials-slider">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">"Nizomjon AI completely revolutionized how we handle server deployment automation. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <div>
+                            <h4 class="author-name">Alex Johnson</h4>
+                            <p class="author-title">DevOps Director at CloudScale</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"The visual workflow builder makes agent coordination an absolute breeze. Best SaaS investment this year."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                        <div>
+                            <h4 class="author-name">Sarah Jenkins</h4>
+                            <p class="author-title">CTO at GrowthLab</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">"Integrating Nizomjon AI into our support ticketing workflow reduced resolution time by over 80%."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                        <div>
+                            <h4 class="author-name">David Chen</h4>
+                            <p class="author-title">Head of Support at FinTech Pro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button id="prev-testimonial" aria-label="Previous Testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+                <button id="next-testimonial" aria-label="Next Testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Lead Capture Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Ready to automate your future?</h2>
+                <p>Sign up now for your 14-day free trial. No credit card required. Cancel at any time.</p>
+                <ul class="contact-points">
+                    <li><i class="fa-solid fa-circle-check"></i> Free setup assistance</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Comprehensive API access</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Fully functional 14-day trial</li>
+                </ul>
+            </div>
+            <div class="contact-form-container">
+                <form class="contact-form" id="lead-form">
+                    <div class="form-group">
+                        <label for="user-name">Full Name</label>
+                        <input type="text" id="user-name" required placeholder="Nizomjon Husanov">
+                    </div>
+                    <div class="form-group">
+                        <label for="user-email">Work Email</label>
+                        <input type="email" id="user-email" required placeholder="nizomjon@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="company-size">Company Size</label>
+                        <select id="company-size">
+                            <option value="1-10">1 - 10 employees</option>
+                            <option value="11-50">11 - 50 employees</option>
+                            <option value="51-200">51 - 200 employees</option>
+                            <option value="200+">200+ employees</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Claim Free Trial <i class="fa-solid fa-sparkles"></i></button>
+                </form>
+                <div class="form-success-msg" id="form-success-msg">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>You are on the list!</h3>
+                    <p>We've sent an onboarding package to your email address.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <span class="logo-dot"></span> Nizomjon<span>AI</span>
+                </a>
+                <p>Empowering teams with state-of-the-art autonomous workflows.</p>
+            </div>
+            <div class="footer-links-grid">
+                <div>
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">API Reference</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nizomjon AI. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
